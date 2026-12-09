@@ -1,0 +1,5 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>InvoiceGuard | SmartDocs Challenge</title><link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head><body>
+<header><div class="wrap nav"><a class="brand" href="/">Invoice<span>Guard</span></a><span>AI-assisted invoice review</span></div></header>
+<main class="wrap">{% with messages=get_flashed_messages(with_categories=true) %}{% if messages %}{% for category,message in messages %}<div class="flash {{category}}">{{message}}</div>{% endfor %}{% endif %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer class="wrap">InvoiceGuard · SmartDocs Associate Developer Challenge · Human verification required before payment</footer></body></html>
